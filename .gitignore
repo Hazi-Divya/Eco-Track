@@ -1,0 +1,73 @@
+# ----------------------------
+# Python / Flask
+# ----------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+backend/venv/
+backend/.venv/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Flask instance / local db
+instance/
+*.sqlite3
+*.db
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# Testing / cache
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Build / distribution
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ----------------------------
+# Node / React / Vite
+# ----------------------------
+node_modules/
+sustainable-tracker/node_modules/
+
+# Vite build output
+sustainable-tracker/dist/
+dist/
+
+# Cache
+.cache/
+.parcel-cache/
+.eslintcache
+
+# Local env files
+sustainable-tracker/.env
+sustainable-tracker/.env.*
+!sustainable-tracker/.env.example
+
+# ----------------------------
+# Optional
+# ----------------------------
+*.tmp
+*.swp
